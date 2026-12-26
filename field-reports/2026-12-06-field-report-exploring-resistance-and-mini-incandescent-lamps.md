@@ -130,7 +130,7 @@ The miniature bulb was connected directly to a $9\text{ V}$ battery to verify op
 
 <img src="../images/fieldreport11_figure4-2.jpg">
 
-<p align="center">Figure 4-2: Experiment B – Pushbutton-Controlled Circuit</p>
+<p align="center">Figure 4-2</p>
 
 A tactile pushbutton switch was introduced between the battery and the bulb. Prior to construction, a continuity test was performed to identify the internal connections of the switch.
 
