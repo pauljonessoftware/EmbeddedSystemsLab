@@ -119,7 +119,7 @@ The calculated $100\ \Omega$ represents an approximate operating resistance at t
 
 <img src="../images/fieldreport11_figure4-1.jpg">
 
-<center>*Figure 4-1: Experiment A – Direct Battery Connection*</center>
+<p align="center"><b>Figure 4-1</b></p>
 
 The miniature bulb was connected directly to a $9\text{ V}$ battery to verify operation. Rather than immediately constructing a breadboard circuit, the bulb leads were briefly connected to the battery terminals to confirm basic operation.
 
@@ -130,7 +130,7 @@ The miniature bulb was connected directly to a $9\text{ V}$ battery to verify op
 
 <img src="../images/fieldreport11_figure4-2.jpg">
 
-*(Figure 4-2: Experiment B – Pushbutton-Controlled Circuit)*
+<p align="center">Figure 4-2: Experiment B – Pushbutton-Controlled Circuit</p>
 
 A tactile pushbutton switch was introduced between the battery and the bulb. Prior to construction, a continuity test was performed to identify the internal connections of the switch.
 
@@ -141,7 +141,7 @@ A tactile pushbutton switch was introduced between the battery and the bulb. Pri
 
 <img src="../images/fieldreport11_figure4-3.jpg">
 
-*(Figure 4-3: Experiment C – Series Resistor Using 9V)*
+<p align="center"><b>Figure 4-3</b></p>
 
 A $1\text{ k}\Omega$ resistor was introduced in series with the incandescent bulb.
 
@@ -221,7 +221,7 @@ This is the theoretical energy stored at $9\text{ V}$. It does not establish how
 
 <img src="../images/fieldreport11_figure5-1.jpg">
 
-*(Figure 5-1: Experiment E – Resistor Characterization Using a 5V Supply)*
+<p align="center"><b>Figure 5-1</b></p>
 
 After verifying the bulb's $5\text{ V}$, $50\text{ mA}$ rating, I repeated the resistor experiments using the $5\text{ V}$ output available from the Arduino Uno. This provided a supply voltage matching the bulb's rated voltage.
 
