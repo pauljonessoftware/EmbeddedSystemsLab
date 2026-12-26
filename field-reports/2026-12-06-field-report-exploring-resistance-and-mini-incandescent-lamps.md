@@ -119,7 +119,7 @@ The calculated $100\ \Omega$ represents an approximate operating resistance at t
 
 <img src="../images/fieldreport11_figure4-1.jpg">
 
-*(Figure 4-1: Experiment A – Direct Battery Connection)*
+<center>*Figure 4-1: Experiment A – Direct Battery Connection*</center>
 
 The miniature bulb was connected directly to a $9\text{ V}$ battery to verify operation. Rather than immediately constructing a breadboard circuit, the bulb leads were briefly connected to the battery terminals to confirm basic operation.
 
